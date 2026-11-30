@@ -1,0 +1,87 @@
+h1{color:blue;}
+
+p{color:red;}
+
+#banana {
+  background-color: yellow;
+}
+
+.list {
+    background-color: orange;
+}
+
+.box {
+  background-color: beige;
+}
+/* 자손 선택자 */
+.box .children {
+  color:coral
+}
+
+/* 인접 형제 선택자 */
+.top-item + .list {
+  background-color:brown;
+}
+
+/* 일반 형제 선택 */
+.list ~ .list {
+  margin-top: 8px;
+}
+
+/* 가상 선택자 */
+.btn {
+  background-color: aqua;
+border: none;
+cursor: pointer;
+padding: 8px 12px;
+border-radius: 8px;
+scale:1;
+transition: 1s all;
+margin: 20px}
+
+/* 마우스를 올렸을 때 스타일 */
+.btn:hover {
+  background-color:violet;
+  scale: 1,3;
+}
+
+/* width, heigt */
+.box {
+  width: 500px;
+}
+
+.box .children:first-child{
+  width: 80%;
+  background-color: purple;
+}
+  .box .children:nth-child(2){
+  width: 50%;
+  background-color: lime;
+}
+  .box .children:last-child{
+  width: 100%;
+  background-color: lemonchiffon;
+}
+
+.box-model{
+  width: 800px;
+  background-color:chocolate;
+  margin: 10px 20px;
+  padding: 8px 12px;
+  border: 2px solid red;
+}
+
+.box-model-expert {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid skyblue;
+  margin: 100px;
+}
+
+.box-model-sizing {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid greenyellow;
+  box-sizing: border-box;
+  margin: 150px;
+}
